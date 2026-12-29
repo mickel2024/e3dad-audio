@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#183c36">
+<title>الحلقات الصوتية — إعداد خدام ٢٠٢٧</title>
+<link rel="icon" type="image/png" href="fav.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#183c36;--green2:#28564d;--gold:#c9a24b;--gold-soft:#e8d5a8;--paper:#f7f4ed;--ink:#202923;--muted:#5f6a63;--line:#e5e1d7;}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
+body{background:var(--paper);background-image:radial-gradient(#e7e2d4 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.8;font-size:17px;min-height:100vh;}
+header.topbar{background:var(--green);color:#fff;padding:16px 20px;border-bottom:4px solid var(--gold);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;position:sticky;top:0;z-index:50;}
+header.topbar .brand{display:flex;align-items:center;gap:12px;}
+header.topbar .cross{width:48px;height:48px;border:1.5px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold);font-size:26px;flex:none;}
+header.topbar h1{font-size:21px;font-weight:800;}
+header.topbar .sub{font-size:13.5px;color:#dce7df;font-weight:400;}
+.back{text-decoration:none;border:1.5px solid rgba(216,182,108,.5);color:var(--gold-soft);border-radius:12px;padding:8px 15px;font-size:14px;font-weight:700;white-space:nowrap;}
+.aibanner{background:#fffdf3;border-bottom:2px solid var(--gold);color:#6b5a1f;font-size:13px;font-weight:800;text-align:center;padding:11px 16px;line-height:1.7;}
+main{max-width:900px;margin:0 auto;padding:22px 16px 70px;}
+.intro{background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 8px 22px rgba(32,41,35,.08);border-right:6px solid var(--gold);margin-bottom:18px;}
+.intro h2{font-size:18px;color:var(--green);font-weight:800;margin-bottom:6px;}
+.intro p{font-size:14.5px;color:var(--muted);}
+.intro .cnt{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:var(--green);background:#f1efe6;border-radius:999px;padding:4px 14px;}
+.note{background:#fff7e6;border:1.5px solid var(--gold-soft);border-radius:12px;padding:12px 14px;font-size:13.5px;color:#6b5a1f;font-weight:700;margin-bottom:18px;}
+.empty{background:#fff;border-radius:18px;padding:26px 20px;box-shadow:0 10px 26px rgba(32,41,35,.09);border:2px dashed var(--gold-soft);text-align:center;margin-bottom:22px;}
+.empty .big{font-size:40px;line-height:1.2;}
+.empty h3{font-size:19px;color:var(--green);font-weight:800;margin:8px 0 6px;}
+.empty p{font-size:14.5px;color:var(--muted);max-width:520px;margin:0 auto;}
+.empty .soon{display:inline-block;margin-top:14px;background:#f1efe6;border-radius:12px;padding:8px 16px;font-size:13.5px;font-weight:800;color:var(--green);}
+.prog{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 6px 18px rgba(32,41,35,.07);}
+.prog h3{font-size:15px;color:var(--green);font-weight:800;margin-bottom:10px;}
+.prog .row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;}
+.prog .row:last-child{border-bottom:0;}
+.prog .row .nm{font-weight:700;color:var(--ink);}
+.prog .row .st{margin-right:auto;font-size:12.5px;font-weight:800;color:var(--muted);}
+.subj{margin-bottom:26px;}
+.subj-h{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding-bottom:8px;border-bottom:2px solid var(--line);}
+.subj-h .ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:20px;background:color-mix(in srgb,var(--sc) 12%,white);border:1.5px solid color-mix(in srgb,var(--sc) 40%,white);flex:none;}
+.subj-h h3{font-size:17px;font-weight:800;color:var(--green);}
+.subj-h .n{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:auto;}
+.ep{background:#fff;border-radius:14px;padding:14px 16px;box-shadow:0 6px 18px rgba(32,41,35,.07);margin-bottom:12px;border-right:5px solid var(--sc);}
+.ep-h{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px;}
+.ep-h .num{width:34px;height:34px;border-radius:10px;background:var(--sc);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;flex:none;}
+.ep-h h4{font-size:15.5px;font-weight:700;color:var(--ink);line-height:1.6;}
+.ep-h .meta{font-size:12px;color:var(--muted);font-weight:600;margin-top:2px;}
+audio{width:100%;height:40px;display:block;}
+.ep.soon{border-right-color:var(--line);box-shadow:none;background:#fbfaf6;}
+.ep.soon .num{background:#c9c5b8;}
+.ph{margin-top:6px;border:1.5px dashed #d9d4c4;border-radius:10px;padding:9px 12px;font-size:12.5px;font-weight:800;color:#8d8874;text-align:center;background:#fff;}
+.load{text-align:center;color:var(--muted);font-weight:700;padding:40px 0;}
+footer{text-align:center;font-size:12.5px;color:var(--muted);padding:10px 16px 40px;font-weight:700;}
+footer a{color:var(--green);}
+@media(max-width:540px){header.topbar h1{font-size:18px}.ep-h h4{font-size:14.5px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="cross">✝</div>
+    <div><h1>الحلقات الصوتية</h1><div class="sub">برنامج مراجعة منهج إعداد خدام — فصل ماربولس الرسول</div></div>
+  </div>
+  <a class="back" href="/">← رجوع للموقع</a>
+</header>
+<div class="aibanner">معمول بالذكاء الاصطناعي — تحت المراجعة | ملخص من إعداد مايكل، مش نص من الكتاب أو المنهج</div>
+<main>
+  <div class="intro">
+    <h2>🎧 اسمع الدرس في أي وقت</h2>
+    <p>حلقات صوتية لكل درس: حوار بين واحد وواحدة + موسيقى، ٢٠–٢٥ دقيقة للدرس. دوس تشغيل وهتلاقي الحلقة شغالة على طول، وتقدر تسمعها وانت ماشي أو قبل الخدمة.</p>
+    <span class="cnt" id="cnt">…</span>
+  </div>
+  <div class="note">الحلقات دي ملخصات معمولة بالذكاء الاصطناعي من إعداد مايكل، ولسه تحت المراجعة — مش نص من الكتاب ولا من المنهج الأصلي. المرجع دايمًا الكتاب والمنهج.</div>
+  <div id="list"><div class="load">جاري التحميل…</div></div>
+</main>
+<footer>لو حلقة مش شغالة، <a href="/">ارجع للموقع</a> وافتح الدرس من مكانه.</footer>
+<script src="/data/qb.v4.js?v=4"></script>
+<script>
+/* ============================================================
+   الحلقات الصوتية بتاعتنا (حوار + موسيقى) — تتضاف هنا واحدة واحدة.
+   الشكل:  "lesson-id": [ {u:"/media/audio/<file>.m4a", t:"عنوان الحلقة", d:"٢٢:٤٠"} ]
+   lesson-id = <المادة>-<رقم الدرس> زي tarbaweya-103
+   ============================================================ */
+window.__EPISODES = {"tarbaweya-103":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-103-ep.m4a","t":"سمات مرحلة المراهقة","d":"٢٣:١٦"}],"tarbaweya-104":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-104-ep.m4a","t":"أنماط شخصية المراهق","d":"٢١:١٢"}],"tarbaweya-105":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-105-ep.m4a","t":"متاعب ومشكلات المراهق","d":"٢٨:٥٤"}],"tarbaweya-106":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-106-ep.m4a","t":"شباب المرحلة الثانوية","d":"٢٣:٠٤"}],"tarbaweya-107":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-107-ep.m4a","t":"مبادئ في التعامل مع شباب ثانوي","d":"٠٨:٢٩"}],"tarbaweya-108":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-108-ep.m4a","t":"أنماط التعليم","d":"٢١:٥٨"}],"tarbaweya-109":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-109-ep.m4a","t":"الخادم والافتقاد","d":"١٣:٤٢"}],"tarbaweya-110":[{"u":"https://github.com/mickel2024/e3dad-audio/releases/download/audio-v1/tarbaweya-110-ep.m4a","t":"مهارات في الخدمة","d":"٢١:٥٠"}]};
+(function(){
+  var EP=window.__EPISODES||{};
+  function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
+  function hq(n){ if(n===1) return 'حلقة واحدة'; if(n===2) return 'حلقتان'; if(n>=3&&n<=10) return ar(n)+' حلقات'; return ar(n)+' حلقة'; }
+  function md(n){ if(n===1) return 'مادة واحدة'; if(n===2) return 'مادتين'; if(n>=3&&n<=10) return ar(n)+' مواد'; return ar(n)+' مادة'; }
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function parts(a){
+    if(!a) return [];
+    if(!Array.isArray(a)) a=[a];
+    return a.filter(function(x){return x&&x.u;});
+  }
+  function render(){
+    var qb=window.__QB||[], groups=[], total=0, lessonsTotal=0;
+    qb.forEach(function(s){
+      var rows=[], got=0;
+      (s.lessons||[]).forEach(function(l,li){
+        lessonsTotal++;
+        var lid=s.id+'-'+l.n, ps=parts(EP[lid]);
+        if(ps.length) got++;
+        rows.push({lid:lid,li:li,t:l.t,n:s.lessons.length,ps:ps});
+      });
+      total+=got;
+      groups.push({s:s,rows:rows,got:got,tot:(s.lessons||[]).length});
+    });
+    var cnt=document.getElementById('cnt');
+    cnt.textContent=total?(hq(total)+' جاهزة من '+ar(lessonsTotal)+' درس'):('لسه مفيش حلقات — بنسجّل دلوقتي، والهدف '+ar(lessonsTotal)+' حلقة');
+    var list=document.getElementById('list');
+    if(!total){
+      list.innerHTML='<div class="empty"><div class="big">🎙️</div><h3>الحلقات لسه بتتسجل</h3>'
+        +'<p>بنعمل حلقة لكل درس: حوار بين واحد وواحدة + موسيقى، ٢٠–٢٥ دقيقة. أول حلقة جاهزة قريب جدًا وهتنزل هنا على طول.</p>'
+        +'<div class="soon">أول حلقة: الدراسات التربوية — الدرس ٣ «سمات مرحلة المراهقة»</div></div>'
+        +'<div class="prog"><h3>حالة الحلقات بالمادة</h3>'
+        +groups.map(function(g){return '<div class="row"><span class="nm">'+esc(g.s.icon||'')+' '+esc(g.s.name)+'</span><span class="st">٠ من '+ar(g.tot)+'</span></div>';}).join('')
+        +'</div>';
+      return;
+    }
+    list.innerHTML=groups.filter(function(g){return g.got>0;}).map(function(g){
+      return '<section class="subj" style="--sc:'+esc(g.s.color||'#28564d')+'">'
+        +'<div class="subj-h"><div class="ico">'+esc(g.s.icon||'📘')+'</div><h3>'+esc(g.s.name)+'</h3><span class="n">'+hq(g.got)+'</span></div>'
+        +g.rows.filter(function(r){return r.ps.length;}).map(function(r){
+          return r.ps.map(function(p,pi){
+            return '<article class="ep"><div class="ep-h"><div class="num">'+ar(r.li+1)+'</div><div>'
+              +'<h4>'+esc(p.t||r.t)+'</h4>'
+              +'<div class="meta">الدرس '+ar(r.li+1)+' من '+ar(r.n)+(r.ps.length>1?(' · مقطع '+ar(pi+1)+' من '+ar(r.ps.length)):'')+(p.d?(' · '+esc(p.d)):'')+'</div>'
+              +'</div></div><audio controls preload="metadata" src="'+esc(p.u)+'"></audio></article>';
+          }).join('');
+        }).join('')+'</section>';
+    }).join('');
+  }
+  render();
+})();
+</script>
+</body>
+</html>
